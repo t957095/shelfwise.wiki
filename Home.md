@@ -1,12 +1,14 @@
 # ShelfWise Wiki
 
-Welcome to the **ShelfWise** wiki — the living documentation for the AI Product Portfolio Builder that turns UPC barcodes into marketplace-ready listings.
+Welcome to the **ShelfWise** wiki — the living documentation for the AI Product Portfolio Builder that turns a spreadsheet of UPCs and SKUs into a complete, market-ready product catalog.
 
 ## What is ShelfWise?
 
-ShelfWise helps small businesses, liquidation buyers, estate-sale resellers, and wholesalers unlock 30–40% more revenue from pallets and lots by automating product research. Paste a list of UPCs or upload a CSV, and ShelfWise returns enriched, e-commerce-ready product listings with verified images, descriptions, attributes, and citations.
+When someone buys a pallet of inventory, they often receive hundreds of products with nothing but UPC barcodes or internal SKUs. At around 8 minutes per item, a pallet of 400 products can require more than 50 hours of manual research before anything is listed for sale.
 
-**Primary focus:** Help merchants bring products online by turning a POS-exported CSV into marketplace-ready listings for Uber Eats, DoorDash, Grubhub, Shopify, Amazon, eBay, Etsy, and more.
+ShelfWise automates that work. Upload a CSV of UPCs or SKUs, or paste them directly into the app. The system searches across the web — retailer listings, manufacturer pages, marketplaces, specialty stores, distributor catalogs, and public product databases — and uses a multi-step reasoning agent to build cited product records with verified photos, titles, and descriptions.
+
+**Primary use cases:** liquidation pallets, wholesale lots, estate sales, POS-to-marketplace listing generation for Uber Eats, DoorDash, Grubhub, Shopify, Amazon, eBay, Etsy, and more.
 
 ### Key Capabilities
 
