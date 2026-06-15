@@ -90,6 +90,30 @@ Server-Sent Events stream of live job updates. Connect from the browser or any S
 
 List enriched products.
 
+#### `POST /api/products/{upc}/images`
+
+Upload a product image. Saved to `backend/uploads/` and attached to the product record.
+
+**Form field:** `file` (image: jpg, png, webp, gif)
+
+**Response:**
+
+```json
+{
+  "upc": "123456789012",
+  "image_url": "/uploads/123456789012_abc123.jpg",
+  "images": [...]
+}
+```
+
+#### `DELETE /api/products/{upc}/images`
+
+Remove an image from a product record and delete the uploaded file if it is local.
+
+**Query parameter:** `url` — the image URL to remove
+
+### Image Search
+
 **Query parameters:**
 
 | Parameter | Type | Description |
@@ -109,6 +133,15 @@ Get a single consolidated product.
 #### `GET /api/products/{upc}/compare`
 
 Compare the consolidated record with raw source notes.
+
+### Image Search
+
+The pipeline automatically uses name-based image search as a fallback when no verified images are found for a UPC (especially useful for local PLUs). The `backend/image_search.py` module tries, in order:
+
+1. Brave Images API (requires `BRAVE_API_KEY`)
+2. Google Custom Search (requires `GOOGLE_API_KEY` + `GOOGLE_CX`)
+3. DuckDuckGo Images (no API key)
+4. Bing Images (no API key)
 
 ### Search & Stats
 

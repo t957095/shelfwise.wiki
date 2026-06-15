@@ -15,7 +15,7 @@ ShelfWise helps small businesses, liquidation buyers, estate-sale resellers, and
 | **UPC-to-Listing Automation** | Paste UPCs or upload a CSV to get complete product records. |
 | **Multi-Source Scraping** | 10 core sources + up to 271 registry sources queried concurrently (default 10 registry sources). Per-source health tracking. |
 | **Reasoning Agent** | Deduplicates names, weighted-vote brand/category resolution, normalized attributes, and computes confidence scores. |
-| **Verified Imagery** | Downloads candidate images and scores them for background, resolution, focus, sharpness, and duplication. Marketplace-aware sizing. |
+| **Verified Imagery** | Downloads candidate images and scores them for background, resolution, focus, sharpness, and duplication. Marketplace-aware sizing. Falls back to web image search for local PLUs. Supports manual upload/review. |
 | **Optional LLM Enrichment** | Azure OpenAI / GitHub Models / Ollama integration with deterministic local fallback. |
 | **Live Streaming UI** | Real-time SSE progress bars and job status updates. |
 | **Multi-Format Export** | 11 formats with filtering and preview: CSV, JSON, Shopify, Amazon, WooCommerce, eBay, Etsy, BigCommerce, DoorDash, Uber Eats, Grubhub. |

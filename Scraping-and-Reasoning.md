@@ -101,6 +101,16 @@ The LLM can:
 
 If the LLM call fails or no key is configured, the deterministic local result is returned unchanged.
 
+## Local PLU / No-Photo Fallback
+
+For store-specific PLUs and other codes with no public UPC data, ShelfWise falls back to:
+
+1. Building a product record from POS CSV seed data.
+2. Searching the web for product images by name/brand.
+3. Running the same verification pipeline on search results.
+
+This keeps the catalog complete even when global databases have no match.
+
 ## Delivery-App Use Case
 
 For merchants uploading a POS CSV to list items on Uber Eats, DoorDash, or Grubhub, the reasoning agent is especially valuable:

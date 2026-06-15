@@ -23,7 +23,9 @@ All notable changes to ShelfWise are documented in this page.
 - **Scraper:** `ScraperHealth` per-source tracking, configurable retries/timeouts/circuit breakers, smarter error classification.
 - **Reasoning:** weighted brand/category voting, attribute key normalization, category aliasing, cross-field agreement confidence.
 - **Images:** marketplace-specific aspect ratio and resolution scoring, configurable deduplication threshold, content-type validation.
-- **Export:** status/confidence/search filtering, JSON preview mode.
+- **Export:** status/confidence/search filtering, JSON preview mode, multi-image gallery columns in all marketplace formats.
+- **Image search:** name/brand web image search fallback for PLUs and UPCs with no public data (Brave, Google, DuckDuckGo, Bing).
+- **Image upload:** manual product image upload and review endpoints (`POST/DELETE /api/products/{upc}/images`).
 
 ### Notes
 

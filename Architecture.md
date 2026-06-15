@@ -27,7 +27,7 @@ Frontend UI + Marketplace Exports
 | **Input Layer** | Accept UPCs manually or via CSV upload. | `frontend/index.html`, `frontend/app.js`, `main.py` |
 | **Scraper Layer** | Query public product databases concurrently. | `backend/scraper.py`, `backend/scraper_registry.py`, `backend/scraper_registry.json` |
 | **Reasoning Layer** | Consolidate conflicting source data. | `backend/foundry_agent.py` |
-| **Image Layer** | Download, score, and deduplicate images. | `backend/image_verifier.py` |
+| **Image Layer** | Download, score, deduplicate images; marketplace-aware sizing; manual uploads. | `backend/image_verifier.py`, `backend/image_search.py` |
 | **LLM Layer** | Optional enrichment via Azure OpenAI / GitHub Models / Ollama. | `backend/foundry_agent.py`, `backend/foundry_iq.py` |
 | **Storage Layer** | Persist products and jobs. | `backend/database.py` (`shelfwise.db`) |
 | **Output Layer** | Render products and export to marketplaces. | `frontend/app.js`, `backend/main.py` |
