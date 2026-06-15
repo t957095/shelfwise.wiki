@@ -16,12 +16,14 @@ These sources have dedicated parsers and are always queried first:
 | Go-UPC | 0.70 | Product metadata |
 | Buycott | 0.65 | Crowdsourced data |
 | EANdata | 0.60 | European/article numbering |
+| Lookify | 0.55 | Product lookup |
+| UPCDatabase | 0.50 | Community database |
 | Brave Search | 0.45 | Web fallback (requires API key) |
 | Google Search | 0.40 | Web fallback (requires API key) |
 
 ### Registry Sources
 
-`backend/scraper_registry.json` defines **271 configurable sources** in addition to the 8 core sources. The top 30 by weight are used by default to balance coverage against latency.
+`backend/scraper_registry.json` defines **271 configurable sources** in addition to the 10 core sources. By default, the top 10 weighted registry sources are queried. Set the `SHELFWISE_MAX_REGISTRY_SOURCES` environment variable to query more (up to all 271).
 
 Each registry entry includes:
 

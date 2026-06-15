@@ -13,7 +13,7 @@ ShelfWise helps small businesses, liquidation buyers, estate-sale resellers, and
 | Capability | Description |
 |------------|-------------|
 | **UPC-to-Listing Automation** | Paste UPCs or upload a CSV to get complete product records. |
-| **Multi-Source Scraping** | 8 core sources + 270+ registry sources queried concurrently. |
+| **Multi-Source Scraping** | 10 core sources + up to 271 registry sources queried concurrently (default 10 registry sources). |
 | **Reasoning Agent** | Deduplicates names, resolves conflicting fields, merges attributes, and computes confidence scores. |
 | **Verified Imagery** | Downloads candidate images and scores them for background, resolution, focus, and duplication. |
 | **Optional LLM Enrichment** | Azure OpenAI / GitHub Models / Ollama integration with deterministic local fallback. |

@@ -6,7 +6,7 @@ This page tracks where ShelfWise is today and where it is headed.
 
 | Area | Status | Notes |
 |------|--------|-------|
-| Core UPC scraping | ✅ Shipped | 8 core sources + 271-source JSON registry |
+| Core UPC scraping | ✅ Shipped | 10 core sources + 271-source JSON registry (default 10 registry sources) |
 | Reasoning agent | ✅ Shipped | Deterministic consolidation with optional LLM enrichment |
 | Image verification | ✅ Shipped | Local scoring + perceptual-hash deduplication |
 | Web UI | ✅ Shipped | Accessible dark-themed SPA with SSE progress |

@@ -42,6 +42,12 @@ FOUNDRY_API_KEY=ollama
 FOUNDRY_MODEL=llama3.1
 ```
 
+### Scraper Tuning
+
+| Variable | Description |
+|----------|-------------|
+| `SHELFWISE_MAX_REGISTRY_SOURCES` | Number of registry sources to query per UPC (default: `10`, max: `271`) |
+
 ### Optional Search Providers
 
 | Variable | Description |
@@ -73,7 +79,7 @@ This mode is fully functional and requires zero cloud credentials.
 
 ## Tuning the Scraper Registry
 
-`backend/scraper_registry.json` contains 271 configurable sources. The top 30 by weight are used by default. Adjust the `weight` field to change priority, or set `enabled: false` to disable a source.
+`backend/scraper_registry.json` contains 271 configurable sources. By default the top 10 weighted sources are queried per UPC (configurable via `SHELFWISE_MAX_REGISTRY_SOURCES`). Adjust the `weight` field to change priority, or set `enabled: false` to disable a source.
 
 ## Docker Environment
 

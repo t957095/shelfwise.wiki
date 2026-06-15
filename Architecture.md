@@ -47,8 +47,8 @@ FastAPI application entry point. Responsibilities:
 
 `UPCScraper.scrape_all(upc)` handles concurrent lookups across:
 
-- **Core sources** with dedicated parsers (Open Food Facts, UPCItemDB, BarcodeLookup, Go-UPC, Buycott, EANdata, Brave Search, Google Search).
-- **Registry sources** loaded from `scraper_registry.json` (271 configurable sources; top 30 by default).
+- **Core sources** with dedicated parsers (Open Food Facts, UPCItemDB, BarcodeLookup, Go-UPC, Buycott, EANdata, Lookify, UPCDatabase, Brave Search, Google Search).
+- **Registry sources** loaded from `scraper_registry.json` (271 configurable sources; default 10 queried, configurable via `SHELFWISE_MAX_REGISTRY_SOURCES`).
 
 Resilience features:
 
