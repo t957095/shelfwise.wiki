@@ -36,10 +36,11 @@ Each registry entry includes:
 ### Concurrency & Resilience
 
 - All sources for a single UPC are queried concurrently.
-- Circuit breakers skip sources that fail repeatedly.
-- Exponential backoff retries recover transient failures.
+- Circuit breakers skip sources that fail repeatedly (configurable threshold/recovery time).
+- Exponential backoff retries recover transient failures; 4xx client errors are not retried except 429.
 - Request coalescing prevents duplicate in-flight requests.
 - Rotating user-agents reduce blocking.
+- `ScraperHealth` records per-source calls, success rate, and average latency; exposed via `/api/metrics`.
 
 ## Reasoning Layer
 

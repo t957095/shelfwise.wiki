@@ -18,6 +18,13 @@ All notable changes to ShelfWise are documented in this page.
 - GitHub Actions CI pipeline.
 - POS CSV import workflow for delivery-app listing generation.
 
+### Framework Improvements
+
+- **Scraper:** `ScraperHealth` per-source tracking, configurable retries/timeouts/circuit breakers, smarter error classification.
+- **Reasoning:** weighted brand/category voting, attribute key normalization, category aliasing, cross-field agreement confidence.
+- **Images:** marketplace-specific aspect ratio and resolution scoring, configurable deduplication threshold, content-type validation.
+- **Export:** status/confidence/search filtering, JSON preview mode.
+
 ### Notes
 
 - Built for the Agents League Hackathon 2026 — Reasoning Agents Track.

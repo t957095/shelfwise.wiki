@@ -50,12 +50,13 @@ FastAPI application entry point. Responsibilities:
 - **Core sources** with dedicated parsers (Open Food Facts, UPCItemDB, BarcodeLookup, Go-UPC, Buycott, EANdata, Lookify, UPCDatabase, Brave Search, Google Search).
 - **Registry sources** loaded from `scraper_registry.json` (271 configurable sources; default 10 queried, configurable via `SHELFWISE_MAX_REGISTRY_SOURCES`).
 
-Resilience features:
+Resilience & observability features:
 
-- Circuit breaker pattern
-- Exponential backoff retry
+- Circuit breaker pattern (threshold/recovery configurable via env vars)
+- Exponential backoff retry with error classification (no retry on 4xx except 429)
 - Rotating user-agents
 - Request coalescing
+- Per-source `ScraperHealth` tracking calls, success rate, and average latency
 - Demo fallback data for 3 canonical UPCs
 
 ### `foundry_agent.py`

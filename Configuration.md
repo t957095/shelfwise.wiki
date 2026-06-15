@@ -47,6 +47,11 @@ FOUNDRY_MODEL=llama3.1
 | Variable | Description |
 |----------|-------------|
 | `SHELFWISE_MAX_REGISTRY_SOURCES` | Number of registry sources to query per UPC (default: `10`, max: `271`) |
+| `SHELFWISE_RETRIES` | Number of retries for each HTTP request (default: `2`) |
+| `SHELFWISE_REQUEST_TIMEOUT` | HTTP request timeout in seconds (default: `10.0`) |
+| `SHELFWISE_CIRCUIT_FAILURE_THRESHOLD` | Failures before a source circuit opens (default: `5`) |
+| `SHELFWISE_CIRCUIT_RECOVERY_TIMEOUT` | Seconds before a tripped circuit tries again (default: `60.0`) |
+| `SHELFWISE_IMAGE_DEDUP_THRESHOLD` | Perceptual-hash Hamming distance threshold for image deduplication (default: `8`) |
 
 ### Optional Search Providers
 

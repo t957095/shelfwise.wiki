@@ -128,19 +128,34 @@ Performance metrics for scrapers and reasoning engine.
 
 #### `POST /api/export`
 
-Export the current portfolio.
+Export the current portfolio, optionally filtered.
 
 **Request body:**
 
 ```json
 {
-  "format": "csv"
+  "format": "csv",
+  "status": "complete",
+  "min_confidence": 0.7,
+  "q": "coca",
+  "preview": false,
+  "preview_limit": 5
 }
 ```
 
 Supported formats: `csv`, `json`, `shopify`, `amazon`, `woocommerce`, `ebay`, `etsy`, `bigcommerce`, `doordash`, `ubereats`, `grubhub`.
 
-**Response:** downloadable file.
+Filters:
+
+| Field | Description |
+|-------|-------------|
+| `status` | Only export products with this status (`complete`, `partial`, `error`) |
+| `min_confidence` | Only export products with confidence >= this value |
+| `q` | Search query matched against name, brand, category, UPC |
+| `preview` | If `true`, return a JSON preview instead of a file |
+| `preview_limit` | Number of products to include in preview (default 5, max 50) |
+
+**Response:** downloadable file, or JSON preview when `preview: true`.
 
 ### Foundry IQ
 
