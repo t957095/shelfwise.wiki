@@ -14,7 +14,7 @@ This page tracks where ShelfWise is today and where it is headed.
 | Docker support | ✅ Shipped | Multi-stage `Dockerfile` + `docker-compose.yml` |
 | CI/CD | ✅ Shipped | GitHub Actions lint/test/Docker pipeline |
 | Foundry IQ simulation | ✅ Shipped | Local knowledge graph with BM25 semantic search |
-| Marketplace exports | ✅ Shipped | CSV, JSON, Shopify, Amazon, WooCommerce, eBay, Etsy, BigCommerce |
+| Marketplace exports | ✅ Shipped | CSV, JSON, Shopify, Amazon, WooCommerce, eBay, Etsy, BigCommerce, DoorDash, Uber Eats, Grubhub |
 
 ## Short-Term (Next 1–3 Months)
 
